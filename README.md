@@ -1,6 +1,8 @@
 # ChainOil: Recycle Oil. Get Paid. On-Chain.
 
-**Version:** v1.40 · **Live demo (devnet):** https://hackanation-chain-oil.vercel.app
+**Version:** v1.40 · **Live demo:** https://hackanation-chain-oil.vercel.app
+
+> **Demo status:** the frontend is live on Vercel. The hackathon's Supabase backend (the `chainoil` schema) has been decommissioned. The UI and the wallet login work, but collections, the rate API (`/api/oil-rate`), PIX payouts and the oracle sync will fail until a backend is redeployed using the steps under [Local setup](#local-setup).
 
 > Built for the **Hackanation** hackathon (Solana + Chainlink). ChainOil is a mobile-first PWA that pays people instantly over PIX for used cooking oil, mints an on-chain token for every liter collected, and keeps a public, verifiable record of the environmental impact.
 

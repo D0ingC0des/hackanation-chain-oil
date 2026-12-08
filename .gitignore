@@ -34,3 +34,5 @@ docs/
 
 # Anchor build artifacts
 anchor/target/
+.vercel
+.env*
