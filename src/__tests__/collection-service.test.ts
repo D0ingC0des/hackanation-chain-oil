@@ -31,6 +31,9 @@ function mockFromReturning(result: unknown) {
     maybeSingle: vi.fn().mockResolvedValue(result),
     insert: vi.fn().mockReturnThis(),
     update: vi.fn().mockReturnThis(),
+    // Thenable: queries that end on select()/eq() resolve to the same result
+    then: (resolve: (v: unknown) => unknown, reject?: (e: unknown) => unknown) =>
+      Promise.resolve(result).then(resolve, reject),
   } as any);
 }
 

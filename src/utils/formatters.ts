@@ -61,5 +61,7 @@ export function fmtDate(iso: string): string {
 }
 
 export function truncate(key: string): string {
+  // "abcd...wxyz" is 11 chars: shorter strings would only get longer
+  if (key.length <= 11) return key;
   return `${key.slice(0, 4)}...${key.slice(-4)}`;
 }
