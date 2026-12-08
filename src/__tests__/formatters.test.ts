@@ -148,10 +148,11 @@ describe("fmtDate", () => {
 describe("truncate — endereços Solana", () => {
   it("trunca chave pública padrão", () => {
     const key = "VwM1cXXgCRJr3vDdAxS34WAQ7tGbDJK37juShWYqNjV";
-    expect(truncate(key)).toBe("VwM1...NjV");
+    expect(truncate(key)).toBe("VwM1...qNjV");
   });
 
   it("preserva strings curtas", () => {
-    expect(truncate("ABCD1234")).toBe("ABCD...234");
+    expect(truncate("ABCD1234")).toBe("ABCD1234");
+    expect(truncate("ABCDE12345X")).toBe("ABCDE12345X");
   });
 });
